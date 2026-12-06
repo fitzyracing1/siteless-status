@@ -12,7 +12,7 @@ through an approval queue.
 ```bash
 git clone https://github.com/fitzyracing1/siteless-status
 cd siteless-status
-npm run setup          # checks Node 22.13+, creates ~/.siteless, self-tests, prints the MCP config
+npm run setup          # installs @fitzyracing/siteless-core if needed, checks Node 22.13+, creates ~/.siteless, self-tests, prints the MCP config
 ```
 
 Or import the **Siteless Status** Grok Bot template (`grok-bot/template.json`), or
@@ -72,7 +72,7 @@ npm run --silent cli -- queue_list --status pending
 |---|---|
 | `src/service.mjs` | This service: schema, tools, hooks |
 | `src/app.mjs`, `bin/` | Wiring, stdio MCP server, CLI |
-| `vendor/siteless-core/` | The siteless core, vendored unchanged (see `CORE_VERSION.json`) |
+| `@fitzyracing/siteless-core` | The siteless core (npm dependency, pinned at 0.1.0 in package.json) |
 | `grok-bot/` | Operating skill, getting-started skill, `bot.json`, generated `template.json` |
 | `scripts/` | `setup`, `build-templates`, MCP probe |
 

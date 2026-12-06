@@ -1,7 +1,7 @@
 // status: a status page with no page. Services are checked by OUTBOUND HTTP GET
 // from this machine (nothing listens for inbound traffic). Outages and
 // recoveries become drafts in the outbox; nothing auto-posts.
-import { logAction, plain, plainAll, getSetting, setSetting, str, num, bool, obj, enumOf, queueDraft, owner, clip } from '../vendor/siteless-core/index.mjs';
+import { logAction, plain, plainAll, getSetting, setSetting, str, num, bool, obj, enumOf, queueDraft, owner, clip } from '@fitzyracing/siteless-core';
 
 export const SEVERITIES = ['minor', 'major', 'critical'];
 export const STATES = ['investigating', 'identified', 'monitoring', 'resolved'];
