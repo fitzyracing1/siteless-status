@@ -1,0 +1,5 @@
+{
+  "profile": { "name": "Siteless Status", "description": "A status page with no page: watches your sites and APIs, tracks outages, and drafts outage and all-clear posts for X that go out only when you approve them." },
+  "skills": ["siteless-status", "siteless-status-getting-started"],
+  "gettingStarted": "siteless-status-getting-started"
+}

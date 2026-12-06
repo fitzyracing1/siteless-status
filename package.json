@@ -1,0 +1,19 @@
+{
+  "name": "siteless-status",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A status page with no page: watches your sites and APIs, tracks outages, and drafts outage and all-clear posts for X that go out only when you approve them.",
+  "license": "MIT",
+  "author": "Joshua Almeida",
+  "type": "module",
+  "bin": { "siteless-status": "bin/cli.mjs", "siteless-status-mcp": "bin/mcp.mjs" },
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning bin/mcp.mjs",
+    "cli": "node --disable-warning=ExperimentalWarning bin/cli.mjs",
+    "setup": "node --disable-warning=ExperimentalWarning scripts/setup.mjs",
+    "templates": "node scripts/build-templates.mjs",
+    "templates:check": "node scripts/build-templates.mjs --check",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.mjs\""
+  }
+}
